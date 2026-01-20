@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Text Extractor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="main-layout">
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-cube"></i>
+                <span>TextExtractor.ai</span>
+            </div>
+            <div class="model-switch">
+                <span class="switch-label">v1</span>
+                <label class="switch">
+                    <input type="checkbox" id="modelToggle">
+                    <span class="slider round"></span>
+                </label>
+                <span class="switch-label">v2</span>
+            </div>
+        </header>
+
+        <div class="chat-container" id="chatContainer">
+            <!-- Welcome Message -->
+            <div class="welcome-screen" id="welcomeScreen">
+                <div class="globe-container">
+                    <div class="globe globe-1"></div>
+                    <div class="globe globe-2"></div>
+                </div>
+                <h1>What would you like to extract?</h1>
+                <p>Upload an image to get started.</p>
+            </div>
+
+            <!-- Messages will be injected here -->
+        </div>
+
+        <div class="input-area">
+            <div class="input-container">
+                <button class="attach-btn" id="uploadBtn" title="Upload Image">
+                    <i class="fa-solid fa-plus"></i>
+                </button>
+                <input type="file" id="fileInput" accept="image/*" style="display: none;">
+
+                <div class="input-placeholder" id="dropZone">
+                    Drag and drop image here or click + to upload
+                </div>
+
+                <div class="upload-preview" id="uploadPreview" style="display: none;">
+                    <img id="previewImg" src="" alt="Preview">
+                    <button class="remove-btn" id="removePreview"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+
+                <button class="send-btn" id="sendBtn" disabled>
+                    <i class="fa-solid fa-arrow-up"></i>
+                </button>
+            </div>
+            <div class="footer-text">
+                AI can make mistakes. Verify extracted text.
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js" data-cfasync="false"></script>
+</body>
+
+</html>
